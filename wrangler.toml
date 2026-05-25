@@ -1,0 +1,8 @@
+name = "aether-atlas"
+compatibility_date = "2026-05-24"
+
+[pages]
+# Define the build command and output directory
+# Cloudflare Pages will detect Jekyll automatically, but specifying helps
+# Build command: bundle exec jekyll build
+# Output directory: docs/_site
