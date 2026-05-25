@@ -2,7 +2,7 @@ title: "Aether Atlas"
 description: "Dominascriptorum's living domain ledger and web control panel."
 baseurl: "" # no subfolder since you're using a custom domain
 url: "https://atlas.omniversalmedia.info"
-theme: minima
+#theme: minima
 
 markdown: kramdown
 highlighter: rouge
